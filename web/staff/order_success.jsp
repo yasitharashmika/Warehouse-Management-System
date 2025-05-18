@@ -42,7 +42,7 @@
     <div class="sidebar p-3">
         <h4 class="mb-4">WMS Manager</h4>
         <nav class="nav flex-column">
-            <a class="nav-link" href="dashboard_staff.jsp">
+            <a class="nav-link" href="${pageContext.request.contextPath}/StaffDashboardServlet">
                 <i class="fas fa-tachometer-alt me-2"></i>Dashboard
             </a>
             <div class="sidebar-section">ACTIONS</div>
